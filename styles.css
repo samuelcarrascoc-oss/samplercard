@@ -498,3 +498,8 @@ mark { color: inherit; padding: 0 .06em; white-space: nowrap; background: linear
 
 /* precio tachado (ofertas de TCGMatch, 27-nov-2026) */
 .antes { font-size: .72em; font-weight: 700; opacity: .6; margin-right: 4px; text-decoration-thickness: 2px; }
+
+/* Mínimo de compra TCGMatch (28-nov-2026) */
+.intro .aviso-min { margin-top: 12px; display: inline-block; padding: 8px 12px; border: 1.5px solid var(--tcg); border-radius: 10px; color: inherit; font-size: .9rem; line-height: 1.35; }
+.intro .aviso-min strong { color: var(--tcg); }
+.nota-min { color: var(--tcg); font-weight: 600; }

@@ -189,6 +189,7 @@ function abrirFicha(p) {
         <a class="boton whatsapp" href="${linkWhatsapp(p)}" target="_blank" rel="noopener">Consultar al WhatsApp</a>
         ${p.id ? `<a class="boton tcgmatch" href="${TCGMATCH}${esc(p.id)}" target="_blank" rel="noopener">Comprar en TCG Match</a>` : ""}
       </div>
+      ${p.id ? `<p class="nota nota-min">Mínimo $8.000 por pedido en TCGMatch (puedes sumar varias cartas).</p>` : ""}
       <p class="nota">Retiro coordinado en Estación Central o envío (costo aparte).</p>
       ${p.descripcion ? `<p class="descripcion">${esc(p.descripcion)}</p>` : ""}
     </div>`;
