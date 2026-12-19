@@ -32,11 +32,14 @@ function linkWhatsapp(p) {
 async function cargar() {
   try {
     const opcional = (url) => fetch(url, { cache: "no-cache" }).then((r) => r.json()).catch(() => []);
-    const [cat, sell, extras] = await Promise.all([
+    const [cat, sell, extras, spark] = await Promise.all([
       fetch("data/catalogo.json", { cache: "no-cache" }).then((r) => r.json()),
       opcional("data/sellados.json"),
       opcional("data/extras.json"),
+      opcional("data/spark.json"),
     ]);
+    // spark.json: {id TCGMatch: link a la misma publicación en SparkTCG} (lo arma el PC, no la Action)
+    estado.spark = spark && !Array.isArray(spark) ? spark : {};
     // extras.json: productos que no están en TCGMatch (solo WhatsApp); "publicado": false los oculta
     const propios = extras.filter((e) => e.publicado !== false);
     estado.datos = {
@@ -187,7 +190,11 @@ function abrirFicha(p) {
       <p class="stock">${p.stock} disponible${p.stock === 1 ? "" : "s"}</p>
       <div class="botones">
         <a class="boton whatsapp" href="${linkWhatsapp(p)}" target="_blank" rel="noopener">Consultar al WhatsApp</a>
-        ${p.id ? `<a class="boton tcgmatch" href="${TCGMATCH}${esc(p.id)}" target="_blank" rel="noopener">Comprar en TCG Match</a>` : ""}
+        ${p.id ? `<p class="comprar-en">Comprar en</p>
+        <div class="botones-tienda${(estado.spark || {})[p.id] ? "" : " sola"}">
+          <a class="boton tcgmatch" href="${TCGMATCH}${esc(p.id)}" target="_blank" rel="noopener">TCG Match</a>
+          ${(estado.spark || {})[p.id] ? `<a class="boton spark" href="${esc(estado.spark[p.id])}" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>SparkTCG</a>` : ""}
+        </div>` : ""}
       </div>
       ${p.id ? `<p class="nota nota-min">Mínimo $6.000 por pedido en TCGMatch (puedes sumar varias cartas).</p>` : ""}
       <p class="nota">Retiro coordinado en Estación Central o envío (costo aparte).</p>

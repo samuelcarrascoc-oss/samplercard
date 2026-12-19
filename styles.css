@@ -297,6 +297,10 @@ mark { color: inherit; padding: 0 .06em; white-space: nowrap; background: linear
 .boton:hover { transform: translateY(-2px); }
 .boton.whatsapp { background: var(--wa); color: #062b14; }
 .boton.tcgmatch { background: var(--tcg); }
+.comprar-en { margin: 4px 0 -4px; font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; opacity: .7; text-align: center; }
+.botones-tienda { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.botones-tienda.sola { grid-template-columns: 1fr; }
+.boton.spark { background: #1F1A2E; color: #FFD23F; }
 .nota { color: var(--suave); font-size: .8rem; margin: 10px 0 0; }
 
 /* ---------- Buscar lista ---------- */
