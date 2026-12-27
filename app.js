@@ -5,7 +5,7 @@ const POR_TANDA = 48;
 
 const SECCIONES = {
   inicio: { titulo: "samplercard · Pokémon TCG Chile" },
-  lista: { titulo: "Buscar lista" },
+  lista: { titulo: "Cotiza tu lista" },
   singles: { titulo: "Singles", bajada: "Cartas sueltas en stock. Toca una carta para ver el detalle." },
   decks: { titulo: "Deck - Packs", bajada: "Mazos completos y packs de cartas, listos para jugar." },
   accesorios: { titulo: "Accesorios", bajada: "Cajas, pins, peluches y más para cuidar tu colección." },

@@ -63,6 +63,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="meta.css">
 </head>
 <body>
 <div class="aurora" aria-hidden="true"></div>
@@ -83,9 +84,10 @@
   </a>
   <nav class="secciones" aria-label="Secciones">
     <a href="#inicio" data-seccion="inicio">Inicio</a>
-    <a href="#lista" data-seccion="lista" class="destacado">Buscar lista</a>
+    <a href="#lista" data-seccion="lista" class="destacado">Cotiza tu lista</a>
     <a href="#singles" data-seccion="singles">Singles</a>
     <a href="#decks" data-seccion="decks">Deck - Packs</a>
+    <a href="decks-standard/">Decks Standard</a>
     <a href="#accesorios" data-seccion="accesorios">Accesorios</a>
     <a href="#sellados" data-seccion="sellados">Sellados</a>
   </nav>
@@ -101,7 +103,14 @@
     </section>
   </noscript>
   <div class="portada" id="portada" hidden>
+    <a class="meta" href="decks-standard/">
+      <span class="meta-texto"><strong>¿Qué deck vas a jugar?</strong>
+      <span id="meta-bajada">Mira los decks Standard más jugados, cómo funcionan y qué cartas tenemos.</span>
+      <span class="btn btn--principal">Ver los decks</span></span>
+      <span class="meta-arte" aria-hidden="true"><i class="cinta-retro"></i><svg class="disco" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><g class="disco-gira"><circle cx="200" cy="200" r="198" fill="#1A1622"/><g fill="none" stroke="#FFF6E6" stroke-opacity=".13" stroke-width="1.6"><circle cx="200" cy="200" r="184"/><circle cx="200" cy="200" r="170"/><circle cx="200" cy="200" r="156"/><circle cx="200" cy="200" r="142"/><circle cx="200" cy="200" r="128"/><circle cx="200" cy="200" r="114"/><circle cx="200" cy="200" r="100"/></g><path d="M200 200 L200 4 A196 196 0 0 1 339 61 Z" fill="#FFF6E6" fill-opacity=".12"/><path d="M200 200 L200 396 A196 196 0 0 1 61 339 Z" fill="#FFF6E6" fill-opacity=".12"/><circle cx="200" cy="200" r="74" fill="#E5446D"/><path d="M126 200 A74 74 0 0 0 274 200 Z" fill="#FFF6E6"/><circle cx="200" cy="200" r="74" fill="none" stroke="#1A1622" stroke-width="5"/><circle cx="200" cy="200" r="9" fill="#F2B824"/></g></svg><span class="meta-abanico" id="meta-pista"></span></span>
+    </a>
     <section class="vitrina vitrina--hero">
+      <i class="cinta-retro" aria-hidden="true"></i>
       <!-- vinilo girando detrás de las cartas: mismo disco, anillo rojo y brazo amarillo del logo -->
       <svg class="vinilo" viewBox="0 0 440 420" aria-hidden="true" focusable="false">
         <g class="vinilo-disco">
@@ -125,7 +134,7 @@
         <p>Singles en inglés y español revisados uno a uno, con precio y stock al día. Entrega coordinada en la Región Metropolitana o envío (costo aparte).</p>
         <div class="acciones">
           <a class="btn btn--principal" href="#singles">Ver singles</a>
-          <a class="btn btn--suave" href="#lista">Buscar mi lista</a>
+          <a class="btn btn--suave" href="#lista">Cotizar mi lista</a>
         </div>
         <div class="cifras" id="cifras"></div>
       </div>
@@ -140,13 +149,14 @@
     </div>
 
     <section class="vitrina vitrina--invertida vitrina--lista">
+      <i class="cinta-retro" aria-hidden="true"></i><svg class="disco" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><g class="disco-gira"><circle cx="200" cy="200" r="198" fill="#1A1622"/><g fill="none" stroke="#FFF6E6" stroke-opacity=".13" stroke-width="1.6"><circle cx="200" cy="200" r="184"/><circle cx="200" cy="200" r="170"/><circle cx="200" cy="200" r="156"/><circle cx="200" cy="200" r="142"/><circle cx="200" cy="200" r="128"/><circle cx="200" cy="200" r="114"/><circle cx="200" cy="200" r="100"/></g><path d="M200 200 L200 4 A196 196 0 0 1 339 61 Z" fill="#FFF6E6" fill-opacity=".12"/><path d="M200 200 L200 396 A196 196 0 0 1 61 339 Z" fill="#FFF6E6" fill-opacity=".12"/><circle cx="200" cy="200" r="74" fill="#E5446D"/><path d="M126 200 A74 74 0 0 0 274 200 Z" fill="#FFF6E6"/><circle cx="200" cy="200" r="74" fill="none" stroke="#1A1622" stroke-width="5"/><circle cx="200" cy="200" r="9" fill="#F2B824"/></g></svg>
       <div class="vitrina-texto">
-        <span class="etiqueta etiqueta--roja">Nuevo · Buscar lista</span>
+        <span class="etiqueta etiqueta--roja">Cotiza tu lista</span>
         <h2>Pega tu lista y te armamos el pedido.</h2>
         <p>Copia tu deck o tu lista de faltantes: buscamos cada carta en nuestro stock, te mostramos qué tenemos y cuánto suma, y lo consultas por WhatsApp en un clic.</p>
-        <div class="acciones"><a class="btn btn--principal" href="#lista">Buscar mi lista</a></div>
+        <div class="acciones"><a class="btn btn--principal" href="#lista">Cotizar mi lista</a></div>
       </div>
-      <a class="vitrina-arte lista-demo" href="#lista" aria-label="Buscar mi lista">
+      <a class="vitrina-arte lista-demo" href="#lista" aria-label="Cotizar mi lista">
         <span class="demo-cabeza"><b>Tu lista</b><span>lado A</span></span>
         <span class="demo-linea ok"><i>01</i><span>4× Pikachu 051/128</span><b>✓</b></span>
         <span class="demo-linea ok"><i>02</i><span>1× Greninja ex MEP 099</span><b>✓</b></span>
@@ -157,6 +167,7 @@
     </section>
 
     <section class="vitrina" id="v-decks">
+      <i class="cinta-retro" aria-hidden="true"></i><svg class="disco" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><g class="disco-gira"><circle cx="200" cy="200" r="198" fill="#1A1622"/><g fill="none" stroke="#FFF6E6" stroke-opacity=".13" stroke-width="1.6"><circle cx="200" cy="200" r="184"/><circle cx="200" cy="200" r="170"/><circle cx="200" cy="200" r="156"/><circle cx="200" cy="200" r="142"/><circle cx="200" cy="200" r="128"/><circle cx="200" cy="200" r="114"/><circle cx="200" cy="200" r="100"/></g><path d="M200 200 L200 4 A196 196 0 0 1 339 61 Z" fill="#FFF6E6" fill-opacity=".12"/><path d="M200 200 L200 396 A196 196 0 0 1 61 339 Z" fill="#FFF6E6" fill-opacity=".12"/><circle cx="200" cy="200" r="74" fill="#E5446D"/><path d="M126 200 A74 74 0 0 0 274 200 Z" fill="#FFF6E6"/><circle cx="200" cy="200" r="74" fill="none" stroke="#1A1622" stroke-width="5"/><circle cx="200" cy="200" r="9" fill="#F2B824"/></g></svg>
       <div class="vitrina-texto">
         <span class="etiqueta">Deck - Packs</span>
         <h2>Abre tu deck y a jugar.</h2>
@@ -169,6 +180,7 @@
     <h2 class="subtitulo"><span>También tenemos</span><i class="pads" aria-hidden="true"><b></b><b></b><b></b></i></h2>
 
     <section class="vitrina vitrina--invertida" id="v-accesorios">
+      <i class="cinta-retro" aria-hidden="true"></i><svg class="disco" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><g class="disco-gira"><circle cx="200" cy="200" r="198" fill="#1A1622"/><g fill="none" stroke="#FFF6E6" stroke-opacity=".13" stroke-width="1.6"><circle cx="200" cy="200" r="184"/><circle cx="200" cy="200" r="170"/><circle cx="200" cy="200" r="156"/><circle cx="200" cy="200" r="142"/><circle cx="200" cy="200" r="128"/><circle cx="200" cy="200" r="114"/><circle cx="200" cy="200" r="100"/></g><path d="M200 200 L200 4 A196 196 0 0 1 339 61 Z" fill="#FFF6E6" fill-opacity=".12"/><path d="M200 200 L200 396 A196 196 0 0 1 61 339 Z" fill="#FFF6E6" fill-opacity=".12"/><circle cx="200" cy="200" r="74" fill="#E5446D"/><path d="M126 200 A74 74 0 0 0 274 200 Z" fill="#FFF6E6"/><circle cx="200" cy="200" r="74" fill="none" stroke="#1A1622" stroke-width="5"/><circle cx="200" cy="200" r="9" fill="#F2B824"/></g></svg>
       <div class="vitrina-texto">
         <span class="etiqueta">Accesorios</span>
         <h2>Más allá de las cartas.</h2>
@@ -179,6 +191,7 @@
     </section>
 
     <section class="vitrina" id="v-sellados" hidden>
+      <i class="cinta-retro" aria-hidden="true"></i><svg class="disco" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><g class="disco-gira"><circle cx="200" cy="200" r="198" fill="#1A1622"/><g fill="none" stroke="#FFF6E6" stroke-opacity=".13" stroke-width="1.6"><circle cx="200" cy="200" r="184"/><circle cx="200" cy="200" r="170"/><circle cx="200" cy="200" r="156"/><circle cx="200" cy="200" r="142"/><circle cx="200" cy="200" r="128"/><circle cx="200" cy="200" r="114"/><circle cx="200" cy="200" r="100"/></g><path d="M200 200 L200 4 A196 196 0 0 1 339 61 Z" fill="#FFF6E6" fill-opacity=".12"/><path d="M200 200 L200 396 A196 196 0 0 1 61 339 Z" fill="#FFF6E6" fill-opacity=".12"/><circle cx="200" cy="200" r="74" fill="#E5446D"/><path d="M126 200 A74 74 0 0 0 274 200 Z" fill="#FFF6E6"/><circle cx="200" cy="200" r="74" fill="none" stroke="#1A1622" stroke-width="5"/><circle cx="200" cy="200" r="9" fill="#F2B824"/></g></svg>
       <div class="vitrina-texto">
         <span class="etiqueta">Sellados</span>
         <h2>Sobres y cajas sin abrir.</h2>
@@ -204,10 +217,10 @@
   </div>
 
   <section class="lista" id="lista-sec" hidden>
-    <div class="intro">
-      <h1>Buscar lista</h1>
-      <p>Pega tu lista (una carta por línea, con cantidad si quieres) y la buscamos en nuestro stock. Sirve el formato de deck del juego online, por ejemplo «4 Pikachu ex SVI 57», o simplemente «Pikachu 051/128».</p>
-    </div>
+    <div class="intro d-cabeza cab-lista"><div>
+      <h1>Cotiza tu lista</h1>
+      <p>Pega tu deck o las cartas que te faltan, una por línea. Te decimos cuáles tenemos, a qué precio y cuánto suman, y nos mandas el pedido por WhatsApp. Sirve el formato de deck del juego online, por ejemplo «4 Pikachu ex SVI 57», o simplemente «Pikachu 051/128».</p>
+    </div><i class="cinta-retro" aria-hidden="true"></i><svg class="disco" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><g class="disco-gira"><circle cx="200" cy="200" r="198" fill="#1A1622"/><g fill="none" stroke="#FFF6E6" stroke-opacity=".13" stroke-width="1.6"><circle cx="200" cy="200" r="184"/><circle cx="200" cy="200" r="170"/><circle cx="200" cy="200" r="156"/><circle cx="200" cy="200" r="142"/><circle cx="200" cy="200" r="128"/><circle cx="200" cy="200" r="114"/><circle cx="200" cy="200" r="100"/></g><path d="M200 200 L200 4 A196 196 0 0 1 339 61 Z" fill="#FFF6E6" fill-opacity=".12"/><path d="M200 200 L200 396 A196 196 0 0 1 61 339 Z" fill="#FFF6E6" fill-opacity=".12"/><circle cx="200" cy="200" r="74" fill="#E5446D"/><path d="M126 200 A74 74 0 0 0 274 200 Z" fill="#FFF6E6"/><circle cx="200" cy="200" r="74" fill="none" stroke="#1A1622" stroke-width="5"/><circle cx="200" cy="200" r="9" fill="#F2B824"/></g></svg></div>
     <div class="lista-form">
       <textarea id="lista-texto" rows="9" placeholder="4 Pikachu 051/128&#10;2 Ultra Ball&#10;1 Greninja ex MEP 099"></textarea>
       <div class="lista-opciones">
@@ -222,11 +235,11 @@
     <div id="lista-resultado"></div>
   </section>
 
-  <section class="intro" id="intro">
+  <section class="intro d-cabeza" id="intro"><div>
     <h1 id="titulo">Singles</h1>
     <p id="bajada">Cartas sueltas en stock. Toca una carta para ver el detalle.</p>
     <p class="aviso-min"><strong>Compras por TCGMatch: mínimo $6.000 por pedido.</strong> Puedes juntar varias cartas para llegar.</p>
-  </section>
+  </div><i class="cinta-retro" aria-hidden="true"></i><svg class="disco" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><g class="disco-gira"><circle cx="200" cy="200" r="198" fill="#1A1622"/><g fill="none" stroke="#FFF6E6" stroke-opacity=".13" stroke-width="1.6"><circle cx="200" cy="200" r="184"/><circle cx="200" cy="200" r="170"/><circle cx="200" cy="200" r="156"/><circle cx="200" cy="200" r="142"/><circle cx="200" cy="200" r="128"/><circle cx="200" cy="200" r="114"/><circle cx="200" cy="200" r="100"/></g><path d="M200 200 L200 4 A196 196 0 0 1 339 61 Z" fill="#FFF6E6" fill-opacity=".12"/><path d="M200 200 L200 396 A196 196 0 0 1 61 339 Z" fill="#FFF6E6" fill-opacity=".12"/><circle cx="200" cy="200" r="74" fill="#E5446D"/><path d="M126 200 A74 74 0 0 0 274 200 Z" fill="#FFF6E6"/><circle cx="200" cy="200" r="74" fill="none" stroke="#1A1622" stroke-width="5"/><circle cx="200" cy="200" r="9" fill="#F2B824"/></g></svg></section>
 
   <section class="filtros" id="filtros">
     <input id="buscar" type="search" placeholder="Buscar carta, set o número" autocomplete="off">
@@ -273,6 +286,7 @@
 </dialog>
 
 <script src="app.js"></script>
+<script src="meta.js"></script>
 <script src="logo.js"></script>
 </body>
 </html>
