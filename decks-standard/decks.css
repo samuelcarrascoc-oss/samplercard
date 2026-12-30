@@ -52,3 +52,8 @@
 /* número del ranking como mini vinilo */
 .d-img b{left:-10px;bottom:-10px;box-sizing:border-box;width:58px;height:58px;min-width:0;padding:0;display:grid;place-items:center;border-radius:50%;border:2px solid var(--panel);background:radial-gradient(circle,#E5446D 0 15px,#1A1622 15.5px 18px,#453E55 18.5px 19px,#1A1622 19.5px 22px,#453E55 22.5px 23px,#1A1622 23.5px)}
 @media(max-width:700px){.d-img b{width:50px;height:50px;left:-7px;bottom:-7px;font-size:.9rem;background:radial-gradient(circle,#E5446D 0 13px,#1A1622 13.5px 16px,#453E55 16.5px 17px,#1A1622 17.5px 20px,#453E55 20.5px 21px,#1A1622 21.5px)}}
+/* rotación (30-dic): etiqueta roja en cada deck y dato arriba; en las cartas, solo una etiqueta chica (pedido 4472/4473) */
+.d-tag.h{background:#B0302F;color:#FFF6E6}
+.d-rota{display:flex;gap:14px;align-items:center;justify-content:space-between;margin:16px 0;padding:14px 16px;border:var(--grosor) solid #B0302F;border-radius:14px;background:var(--panel)}
+.d-rota strong{display:block;font:800 1.1rem/1.25 var(--display)}.d-rota .btn{flex:none;padding:8px 14px;font-size:.9rem}
+.d-cartas .d-sello{display:inline-block;margin-top:4px;padding:1px 8px;border-radius:6px;background:#B0302F;color:#FFF6E6;font:800 .72rem Manrope,sans-serif}
